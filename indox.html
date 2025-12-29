@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foum Zguid Discovery Camp | Majid 2025</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Authentic Sahara tours from Foum Zguid with Majid. 7 years experience. Best transfers to Erg Chegaga.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg { 
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://i.ibb.co/fVtmhXFD/C.jpg'); 
+            background-size: cover; background-position: center; 
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-bold text-xl text-orange-900 tracking-tighter uppercase">Foum Zguid <span class="text-stone-400 font-light">Discovery</span></div>
+            <div class="flex gap-4 items-center">
+                <!-- أزرار تغيير اللغة -->
+                <button onclick="setLang('en')" class="text-xs font-bold text-orange-800">EN</button>
+                <button onclick="setLang('fr')" class="text-xs font-bold text-stone-400 border-l pl-2">FR</button>
+                <!-- زر الحجز الموحد -->
+                <button onclick="openBooking()" class="bg-green-600 text-white px-4 py-2 rounded-full text-xs font-bold shadow hover:bg-green-700 transition">BOOK NOW</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-bg h-[60vh] flex items-center justify-center text-center text-white px-6">
+        <div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 lang-en">Experience the Real Desert</h1>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 lang-fr hidden">Vivez le Vrai Désert</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-90 italic">Guided by Majid - 7 Years of Local Expertise</p>
+            <a href="#about" class="bg-orange-700 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-orange-800 transition">Meet Your Guide</a>
+        </div>
+    </header>
+
+    <!-- Photo Gallery (الصور تعمل الآن) -->
+    <section id="gallery" class="py-16 container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-8 text-orange-900 italic lang-en">Sahara Gallery</h2>
+        <h2 class="text-3xl font-bold mb-8 text-orange-900 italic lang-fr hidden">Galerie du Sahara</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://i.ibb.co/Rp6z6HF5/A.jpg" class="h-64 w-full object-cover rounded-xl shadow-md" alt="Desert A">
+            <img src="https://i.ibb.co/VYRyRJyQ/B.jpg" class="h-64 w-full object-cover rounded-xl shadow-md" alt="Desert B">
+            <img src="https://i.ibb.co/fVtmhXFD/C.jpg" class="h-64 w-full object-cover rounded-xl shadow-md" alt="Desert C">
+            <img src="https://i.ibb.co/WpDBMQmm/F.jpg" class="h-64 w-full object-cover rounded-xl shadow-md" alt="Desert F">
+        </div>
+    </section>
+
+    <!-- Tours -->
+    <section id="tours" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12 text-orange-900 italic lang-en">Organized Tours</h2>
+        <h2 class="text-3xl font-bold text-center mb-12 text-orange-900 italic lang-fr hidden">Tours Organisés</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border">
+                <img src="https://i.ibb.co/cKBdMJph/c57384-50745ba0226049229c184789255ae4ba-mv2.avif" class="w-full h-80 object-cover" alt="Nomad Trail">
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-4 text-stone-800 uppercase">The Nomad Trail</h3>
+                    <p class="text-stone-500 mb-6 lang-en">4 Days / 3 Nights trip from Foum Zguid to El Wazziz and Chegaga.</p>
+                    <p class="text-stone-500 mb-6 lang-fr hidden">Voyage de 4 jours / 3 nuits de Foum Zguid à El Wazziz et Chegaga.</p>
+                    <button onclick="openBooking('Nomad Trail')" class="bg-stone-900 text-white px-8 py-3 rounded-full font-bold hover:bg-orange-800 transition">Book This Tour</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border">
+                <img src="https://i.ibb.co/hJNw0bMn/c57384-e4ee2e554f63449cb9741a1ae0e1e046-mv2.avif" class="w-full h-80 object-cover" alt="Marrakech Trip">
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-4 text-stone-800 uppercase">Marrakech to Desert</h3>
+                    <p class="text-stone-500 mb-6 lang-en">Complete circuit through Atlas Mountains and Erg Chegaga dunes.</p>
+                    <p class="text-stone-500 mb-6 lang-fr hidden">Circuit complet à travers les montagnes de l'Atlas et les dunes de l'Erg Chegaga.</p>
+                    <button onclick="openBooking('Marrakech Trip')" class="bg-stone-900 text-white px-8 py-3 rounded-full font-bold hover:bg-orange-800 transition">Book This Tour</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Majid -->
+    <section id="about" class="py-20 bg-stone-900 text-white">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/3">
+                <img src="https://i.ibb.co/Rp6z6HF5/A.jpg" class="rounded-3xl border-4 border-orange-800 shadow-2xl w-full h-[450px] object-cover" alt="Majid Guide">
+            </div>
+            <div class="md:w-2/3 text-lg leading-relaxed">
+                <h2 class="text-3xl font-bold text-orange-500 mb-6 lang-en uppercase italic">About Majid: Your Happiness First</h2>
+                <h2 class="text-3xl font-bold text-orange-500 mb-6 lang-fr hidden uppercase italic">À propos de Majid : Votre Bonheur d'Abord</h2>
+                
+                <div class="space-y-4 text-stone-300">
+                    <p class="lang-en font-medium">"My goal is simple: You arrive as a guest and leave as a happy friend."</p>
+                    <p class="lang-fr hidden font-medium">"Mon objectif est simple : Vous arrivez en tant qu'invité et repartez en tant qu'ami heureux."</p>
+                    
+                    <p class="lang-en">With over <span class="text-white font-bold underline decoration-orange-500 underline-offset-4">7 years of experience</span> in Foum Zguid, I know the desert like no one else. The most important thing is that you stay happy!</p>
+                    <p class="lang-fr hidden">Avec plus de <span class="text-white font-bold underline decoration-orange-500 underline-offset-4">7 ans d'expérience</span> à Foum Zguid, أنا أقرأ الصحراء ككتاب مفتوح. المهم هو فرحتكم!</p>
+                    
+                    <button onclick="openBooking()" class="inline-block mt-4 bg-green-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-green-700 transition shadow-lg cursor-pointer">
+                        <i class="fab fa-whatsapp mr-2"></i> Custom Trip Inquiry
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transfers & Map -->
+    <section id="transfer" class="py-20 container mx-auto px-6 text-center border-t">
+        <h2 class="text-3xl font-bold mb-10 text-stone-800 italic uppercase lang-en">Transfers & Location</h2>
+        <h2 class="text-3xl font-bold mb-10 text-stone-800 italic uppercase lang-fr hidden">Transferts & Localisation</h2>
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div class="text-left space-y-4">
+                <p class="text-stone-600 italic lang-en">Professional taxi service from Agadir, Marrakech, or Ouarzazate. Safe and local drivers.</p>
+                <p class="text-stone-600 italic lang-fr hidden">Service de taxi professionnel depuis Agadir, Marrakech ou Ouarzazate. Chauffeurs locaux et sûrs.</p>
+                <img src="https://i.ibb.co/vCdWnh2G/Citroen-Berlingo-Grand-Taxi-Maroc.jpg" class="rounded-2xl shadow-lg w-full h-64 object-cover" alt="Taxi Service">
+                <div class="pt-4 flex flex-col gap-2">
+                    <!-- رابط الإيميل -->
+                    <p class="font-bold text-orange-900"><i class="fas fa-envelope mr-2"></i> foumzguiddiscoverycamp@gmail.com</p>
+                    <!-- رابط الواتساب -->
+                    <p class="font-bold text-green-700"><i class="fab fa-whatsapp mr-2"></i> +212 706-295122</p>
+                </div>
+            </div>
+            <div class="h-[400px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white relative">
+                <!-- الخريطة التي زودتني بإحداثياتها -->
+                <iframe src="www.google.com" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal (يظهر عند الضغط على BOOK NOW) -->
+    <div id="bookingModal" class="fixed inset-0 bg-black/80 z-50 hidden items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md rounded-[2rem] relative overflow-hidden shadow-2xl">
+            <button onclick="closeBooking()" class="absolute top-4 right-4 text-3xl text-stone-400 hover:text-black">&times;</button>
+            <div class="bg-orange-800 p-8 text-white text-center">
+                <h3 class="text-xl font-bold uppercase italic lang-en">Book With Majid</h3>
+                <h3 class="text-xl font-bold uppercase italic lang-fr hidden">Réservez avec Majid</h3>
+                <p class="text-orange-200 text-xs mt-1 lang-en">Directly to WhatsApp or Email</p>
+                <p class="text-orange-200 text-xs mt-1 lang-fr hidden">Directement par WhatsApp ou Email</p>
+            </div>
+            <div class="p-8 space-y-6">
+                <!-- زر الواتساب -->
+                <a href="wa.me." target="_blank" class="w-full bg-green-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-green-700 transition flex items-center justify-center gap-3 shadow-lg">
+                    <i class="fab fa-whatsapp text-2xl"></i> Send via WhatsApp
+                </a>
+                <!-- زر الإيميل -->
+                <a href="mailto:foumzguiddiscoverycamp@gmail.com," target="_blank" class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition flex items-center justify-center gap-3 shadow-lg">
+                    <i class="fas fa-envelope text-2xl"></i> Send via Email
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-10 text-center text-stone-400 text-xs border-t bg-white">
+        © 2025 Foum Zguid Discovery Camp | Guided by Majid
+    </footer>
+
+    <script>
+        // Language Toggle
+        function setLang(lang) {
+            document.querySelectorAll('.lang-en').forEach(el => el.classList.toggle('hidden', lang !== 'en'));
+            document.querySelectorAll('.lang-fr').forEach(el => el.classList.toggle('hidden', lang !== 'fr'));
+        }
+
+        // Modal Controls
+        function openBooking() {
+            document.getElementById('bookingModal').classList.remove('hidden');
+            document.getElementById('bookingModal').classList.add('flex');
+        }
+        function closeBooking() {
+            document.getElementById('bookingModal').classList.add('hidden');
+            document.getElementById('bookingModal').classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
